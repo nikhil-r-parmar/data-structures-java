@@ -5,6 +5,11 @@ class Student {
     final int rollNumber;
     final static String COLLEGE_NAME = "KSV";
     final int registrationCode;
+
+    Student(int rollNumber, int registrationCode) {
+        this.rollNumber = rollNumber;
+        this.registrationCode = registrationCode;
+    }
 }
 
 public class FinalVar {
