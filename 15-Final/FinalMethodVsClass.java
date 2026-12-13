@@ -21,6 +21,11 @@ final class Bank {
 
 public class FinalMethodVsClass {
     public static void main(String[] args) {
-        
+        Car car = new Car();
+        car.displayBrand();
+        car.displayModel();
+
+        Bank b = new Bank();
+        b.displayBank();
     }
 }
