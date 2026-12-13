@@ -2,8 +2,11 @@ package com.company;
 
 public class Developer extends Employee {
 
+    int developerId;
+
     public Developer(int id) {
         super(id);
+        developerId = id;
     }
 
     public void displayRole() {
@@ -11,6 +14,6 @@ public class Developer extends Employee {
     }
 
     public void displayId() {
-        System.out.println("Developer ID");
+        System.out.println("Developer ID: " + developerId);
     }
 }
