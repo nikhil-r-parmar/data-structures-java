@@ -1,4 +1,6 @@
 
+package com.shop;
+
 public class Product {
     private int price;
     
