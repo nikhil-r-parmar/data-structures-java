@@ -12,9 +12,12 @@ class Student {
     }
 
     public final void displayDetails() {
+        final int local = 500;
+
         System.out.println("College: " + COLLEGE_NAME);
         System.out.println("Roll Number: " + rollNumber);
         System.out.println("Registration Code: " + registrationCode);
+        System.out.println("Local Value: " + local);
 
     }
 }
