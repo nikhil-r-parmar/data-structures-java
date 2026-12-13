@@ -26,6 +26,7 @@ public class DynamicMethodDispatch {
         Animal animal = new Dog();
         animal.makeSound();
 
-        Mammal
+        Mammal mammal = new Dog();
+        mammal.makeSound();
     }
 }
