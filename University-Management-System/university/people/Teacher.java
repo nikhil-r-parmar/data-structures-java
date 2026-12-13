@@ -1,6 +1,5 @@
 
-package university.academics;
-import people.Student;
+package university.people;
 
 public class Teacher extends Person {
     private String subject;
@@ -10,7 +9,6 @@ public class Teacher extends Person {
         this.subject = subject;
     }
 
-    @Override
     public void displayDetails() {
         System.out.println("Teacher Subject: " + subject);
     }

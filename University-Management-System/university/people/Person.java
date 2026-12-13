@@ -1,12 +1,12 @@
 package university.people;
 
 public class Person {
-    private String name;
-    private int age;
+    protected String name;
+    protected final int id;
 
-    Person(String name, int age) {
+    Person(String name, int id) {
         this.name = name;
-        this.age = age;
+        this.id = id;
     }
 
     public void displayDetails() {
