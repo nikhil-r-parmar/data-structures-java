@@ -31,5 +31,10 @@ public class FieldsVsStatic {
         System.out.println(p.name);
         p.showType();
         p.showName();
+
+        Child c = new Child();
+        System.out.println(c.name);
+        c.showType();
+        c.showName();
     }
 }
