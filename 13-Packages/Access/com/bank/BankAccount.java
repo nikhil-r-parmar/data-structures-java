@@ -11,5 +11,7 @@ public class BankAccount {
         balance += amount;
     }
 
-    
+    public int getBalance() {
+        return balance;
+    }
 }
