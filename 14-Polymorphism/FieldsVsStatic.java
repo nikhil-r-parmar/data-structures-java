@@ -5,7 +5,7 @@ class Parent {
     String name = "Parent";
 
     public static void showType() {
-        System.out.println(name + " Static");
+        System.out.println("Parent Static");
     }
 
     public void showName() {
@@ -17,7 +17,7 @@ class Child extends Parent {
     String name = "Child";
 
     public static void showType() {
-        System.out.println(this.name + " Static");
+        System.out.println("Child Static");
     }
 
     public void showName() {
