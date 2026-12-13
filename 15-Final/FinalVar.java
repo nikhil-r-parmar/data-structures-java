@@ -4,9 +4,9 @@
 class Student {
     final int rollNumber;
     final static String COLLEGE_NAME = "KSV";
-    final int registrationCode;
+    final String registrationCode;
 
-    Student(int rollNumber, int registrationCode) {
+    Student(int rollNumber, String registrationCode) {
         this.rollNumber = rollNumber;
         this.registrationCode = registrationCode;
     }
@@ -21,6 +21,11 @@ class Student {
 
 public class FinalVar {
     public static void main(String[] args) {
-        
+        Student s1 = new Student(101, "REG101");
+        Student s2 = new Student(102, "REG102");
+
+        s1.displayDetails();
+        s2.displayDetails();
+
     }
 }
