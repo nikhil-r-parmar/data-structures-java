@@ -2,14 +2,14 @@
 package university.people;
 
 public class Teacher extends Person {
-    private String subject;
+    private String department;
 
-    public Teacher(String subject, String name, int age) {
-        super(name, age);
-        this.subject = subject;
+    public Teacher(String department, String name, int id) {
+        super(name, id);
+        this.department = department;
     }
 
     public void displayDetails() {
-        System.out.println("Teacher Subject: " + subject);
+        System.out.println("Teacher Department: " + department);
     }
 }

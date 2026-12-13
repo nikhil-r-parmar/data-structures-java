@@ -10,6 +10,6 @@ public class Student extends Person {
     }
 
     public void displayDetails() {
-        System.out.println("Course: " + course);
+        System.out.println("Student Course: " + course);
     }
 }
