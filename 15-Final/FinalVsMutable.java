@@ -10,5 +10,8 @@ public class FinalVsMutable {
         final Student s = new Student();
         s.name = "Nikhil";
         System.out.println("Student Name: " + s.name);
+
+        final int[] arr = {10, 20, 30};
+
     }
 }
