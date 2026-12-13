@@ -23,6 +23,9 @@ class Dog extends Mammal {
 
 public class DynamicMethodDispatch {
     public static void main(String[] args) {
-        
+        Animal animal = new Dog();
+        animal.makeSound();
+
+        Mammal
     }
 }
