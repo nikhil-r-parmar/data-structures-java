@@ -3,8 +3,13 @@
 
 class Vehicle {
     public final void displayBrand() {
-        System.out.println("Car Model: Fortuner");
         System.out.println("Vehicle Brand: Toyota");
+    }
+}
+
+class Car extends Vehicle {
+    public void displayModel() {
+        System.out.println("Car Model: Fortuner");
     }
 }
 
