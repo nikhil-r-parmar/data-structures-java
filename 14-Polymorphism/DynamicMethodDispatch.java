@@ -7,6 +7,13 @@ class Animal {
     }
 }
 
+class Mammal extends Animal {
+    @Override
+    public void makeSound() {
+        System.out.println("Mammal Sound...");
+    }
+}
+
 class Dog extends Animal {
     @Override
     public void makeSound() {
