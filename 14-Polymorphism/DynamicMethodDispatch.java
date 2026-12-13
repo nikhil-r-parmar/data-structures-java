@@ -14,7 +14,7 @@ class Mammal extends Animal {
     }
 }
 
-class Dog extends Animal {
+class Dog extends Mammal {
     @Override
     public void makeSound() {
         System.out.println("Dog barks...");
