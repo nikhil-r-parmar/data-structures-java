@@ -13,8 +13,23 @@ class Parent {
     }
 }
 
+class Child extends Parent {
+    String name = "Child";
+
+    public static void showType() {
+        System.out.println(this.name + " Static");
+    }
+
+    public void showName() {
+        System.out.println(this.name + " Method");
+    }
+}
+
 public class FieldsVsStatic {
     public static void main(String[] args) {
-        
+        Parent p = new Child();
+        System.out.println(p.name);
+        p.showType();
+        p.showName();
     }
 }
