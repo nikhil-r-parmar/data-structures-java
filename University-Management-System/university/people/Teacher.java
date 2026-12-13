@@ -4,7 +4,7 @@ package university.people;
 public class Teacher extends Person {
     private String department;
 
-    public Teacher(String department, String name, int id) {
+    public Teacher(String name, int id, String department) {
         super(name, id);
         this.department = department;
     }

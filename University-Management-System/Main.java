@@ -14,6 +14,10 @@ public class Main {
         people[0] = new Person("Nikhil", 18);
         people[1] = new Student("Aarav", 102, cs101);
         people[2] = new Teacher("Nikita Desai", 101, "Computer Science");
+
+        for(Person p : people) {
+            p.displayDetails();
+        }
         
     }
 }

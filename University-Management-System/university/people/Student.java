@@ -3,9 +3,9 @@ package university.people;
 import university.academics.Course;
 
 public class Student extends Person {
-    private String enrolledCourse;
+    private Course enrolledCourse;
 
-    public Student(Course enrolledCourse, String name, int id) {
+    public Student(String name, int id, Course enrolledCourse) {
         super(name, id);
         this.enrolledCourse = enrolledCourse;
     }
