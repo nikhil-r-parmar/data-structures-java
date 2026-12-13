@@ -12,6 +12,13 @@ public class FinalVsMutable {
         System.out.println("Student Name: " + s.name);
 
         final int[] arr = {10, 20, 30};
+        arr[1] = 200;
+
+        for(int no : arr) {
+            System.out.println(no);
+        }
+
+        // 
 
     }
 }
