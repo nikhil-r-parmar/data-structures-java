@@ -11,7 +11,7 @@ public class Student {
     }
 
     public void display() {
-        System.out.println("Name: " + name);
+        System.out.println("Student Name: " + name);
         System.out.println("Roll No: " + rollNumber);
     }
 }
