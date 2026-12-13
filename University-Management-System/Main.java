@@ -10,10 +10,19 @@ public class Main {
     public static void main(String[] args) {
         Course cs101 = new Course(101, "Data Structures");
 
-        Person[] people = new Person[3];
-        people[0] = new Person("Nikhil", 18);
-        people[1] = new Student("Aarav", 102, cs101);
-        people[2] = new Teacher("Nikita Desai", 101, "Computer Science");
+        Student student = new Student("Aarav", 102)
+        Teacher teacher = new Teacher("Nikita Desai", 101, "Computer Science");
+
+        // Subclasses directly inherit and execute Person's final showId() method
+        student.showId();
+        teacher.showId();
+
+        // Dynamic Method Dispatch using a Person[] reference array
+        Person[] people = {
+            new Person("Nikhil", 18),
+            student,
+            teacher
+        };
 
         for(Person p : people) {
             p.displayDetails();
