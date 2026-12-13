@@ -9,6 +9,9 @@ class AnimalHandler {
 
 public class PolymorphicParameters {
     public static void main(String[] args) {
-        
+        AnimalHandler anHandle = new AnimalHandler();
+        anHandle.makeAnimalSound(new Dog());
+        anHandle.makeAnimalSound(new Cat());
+
     }
 }
