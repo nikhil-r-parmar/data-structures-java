@@ -18,7 +18,6 @@ public class FinalVsMutable {
             System.out.println(no);
         }
 
-        // 
-
+        // final restricts reassignment of the reference. it dose not make the referenced object or array immutable.
     }
 }
