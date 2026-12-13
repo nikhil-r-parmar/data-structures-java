@@ -24,6 +24,10 @@ class Cat extends Animal {
 
 public class RunTime {
     public static void main(String[] args) {
-        
+        Animal animal = new Dog();
+        animal.makeSound();
+
+        Animal animal2 = new Cat();
+        animal2.makeSound();
     }
 }
