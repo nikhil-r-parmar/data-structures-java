@@ -10,6 +10,7 @@ public class Teacher extends Person {
         this.subject = subject;
     }
 
+    @Override
     public void displayDetails() {
         System.out.println("Teacher Subject: " + subject);
     }
