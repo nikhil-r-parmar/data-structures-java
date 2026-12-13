@@ -2,6 +2,8 @@
 // Create a Java program demonstrating final methods and final classes.
 
 class Vehicle {
+
+    // final method cannot overrided because it declared final which means declared only once.
     public final void displayBrand() {
         System.out.println("Vehicle Brand: Toyota");
     }
@@ -13,6 +15,7 @@ class Car extends Vehicle {
     }
 }
 
+// final class cannot overrided because it declared final which means declared only once.
 final class Bank {
     public void displayBank() {
         System.out.println("Bank: SBI");
@@ -27,5 +30,6 @@ public class FinalMethodVsClass {
 
         Bank b = new Bank();
         b.displayBank();
+
     }
 }
