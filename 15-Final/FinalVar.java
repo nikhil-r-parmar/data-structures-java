@@ -10,6 +10,13 @@ class Student {
         this.rollNumber = rollNumber;
         this.registrationCode = registrationCode;
     }
+
+    public final void displayDetails() {
+        System.out.println("College: " + COLLEGE_NAME);
+        System.out.println("Roll Number: " + rollNumber);
+        System.out.println("Registration Code: " + registrationCode);
+
+    }
 }
 
 public class FinalVar {
