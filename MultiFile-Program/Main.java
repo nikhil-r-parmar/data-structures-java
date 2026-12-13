@@ -1,4 +1,4 @@
-import company.Employee;
+import com.company.Employee;
 import com.company.Developer;
 import com.company.Manager;
 

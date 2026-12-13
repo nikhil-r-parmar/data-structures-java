@@ -1,4 +1,4 @@
-package company;
+package com.company;
 
 public class Employee {
     final int id;
