@@ -8,8 +8,9 @@ import university.academics.Course;
 
 public class Main {
     public static void main(String[] args) {
-        Person p = new Person("Nikhil", 18);
-        Student s = new Student(101);        
-        Teacher t = new Teacher();
+        Course cs101 = new Course(101, "Data Structures");
+
+        Person[] people = new Person[3];
+        
     }
 }
