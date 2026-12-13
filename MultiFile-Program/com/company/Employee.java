@@ -11,7 +11,7 @@ public class Employee {
         System.out.println("Employee ID: " + id);
     }
 
-    void displayRole() {
+    public void displayRole() {
         System.out.println("Employee");
     }
 

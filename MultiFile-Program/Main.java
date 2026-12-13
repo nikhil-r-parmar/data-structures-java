@@ -7,12 +7,12 @@ public class Main {
         Employee emp = new Developer(101);
         emp.displayRole();
         emp.displayId();
+        emp.displayDevId();
 
         emp = new Manager(102);
         emp.displayRole();
         emp.displayId();
+        emp.displayManId();
 
-        emp.id = 200;
-        Employee.COMPANY = "NewCompany";
     }
 }
