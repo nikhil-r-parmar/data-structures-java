@@ -19,6 +19,10 @@ class Dog extends Mammal {
     public void makeSound() {
         System.out.println("Dog barks...");
     }
+
+    public void displayParentSound() {
+        super.makeSound();
+    }
 }
 
 public class DynamicMethodDispatch {
@@ -32,6 +36,6 @@ public class DynamicMethodDispatch {
         Dog d = new Dog();
         d.makeSound();
 
-        
+        d.displayParentSound();
     }
 }
