@@ -17,6 +17,11 @@ class Calculator {
 
 public class CompileTime {
     public static void main(String[] args) {
-        
+        Calculator calc = new Calculator();
+
+        System.out.println("Sum of two integers: " + calc.add(15, 15));
+        System.out.println("Sum of three integers: " + calc.add(15, 15, 30));
+        System.out.println("Sum of two decimals: " + calc.add(7.5, 8));
+
     }
 }
