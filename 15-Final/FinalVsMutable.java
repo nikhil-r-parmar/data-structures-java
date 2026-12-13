@@ -7,6 +7,8 @@ class Student {
 
 public class FinalVsMutable {
     public static void main(String[] args) {
-        
+        final Student s = new Student();
+        s.name = "Nikhil";
+        System.out.println("Student Name: " + s.name);
     }
 }
