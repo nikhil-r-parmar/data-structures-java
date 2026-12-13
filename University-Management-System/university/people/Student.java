@@ -1,5 +1,6 @@
 
 package university.people;
+import university.academics.Course;
 
 public class Student extends Person {
     private String course;
@@ -9,6 +10,7 @@ public class Student extends Person {
         this.course = course;
     }
 
+    @Override
     public void displayDetails() {
         System.out.println("Student Course: " + course);
     }
