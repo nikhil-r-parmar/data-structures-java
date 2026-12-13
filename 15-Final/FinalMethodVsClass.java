@@ -13,6 +13,12 @@ class Car extends Vehicle {
     }
 }
 
+final class Bank {
+    public void displayBank() {
+        System.out.println("Bank: SBI");
+    }
+}
+
 public class FinalMethodVsClass {
     public static void main(String[] args) {
         
