@@ -9,6 +9,9 @@ public class SuperclassTypedArray {
         animals[1] = new Cat();
         animals[2] = new Dog();
 
-        
+        for(Animal animal : animals){
+            animal.makeSound();
+        }
+
     }
 }
