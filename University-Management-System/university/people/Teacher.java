@@ -1,6 +1,5 @@
 
 package university.people;
-import university.academics.Course;
 
 public class Teacher extends Person {
     private String department;
@@ -12,6 +11,8 @@ public class Teacher extends Person {
 
     @Override
     public void displayDetails() {
-        System.out.println("Teacher Department: " + department);
+        super.displayDetails();
+        System.out.println("Role: Teacher");
+        System.out.println("Department: " + department);
     }
 }

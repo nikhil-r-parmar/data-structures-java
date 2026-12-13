@@ -3,15 +3,17 @@ package university.people;
 import university.academics.Course;
 
 public class Student extends Person {
-    private String course;
+    private String enrolledCourse;
 
-    public Student(String course, String name, int id) {
+    public Student(Course enrolledCourse, String name, int id) {
         super(name, id);
-        this.course = course;
+        this.enrolledCourse = enrolledCourse;
     }
 
     @Override
     public void displayDetails() {
-        System.out.println("Student Course: " + course);
+        super.displayDetails();
+        System.out.println("Role: Student");
+        enrolledCourse.displayCourse();
     }
 }
