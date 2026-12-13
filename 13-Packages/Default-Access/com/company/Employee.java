@@ -4,11 +4,11 @@ package com.company;
 public class Employee {
     int salary;
     
-    Employee(int salary){
+    public Employee(int salary){
         this.salary = salary;
     }
 
-    void displaySalary() {
+    public void displaySalary() {
         System.out.println("Salary: " + salary);
     }
 }
