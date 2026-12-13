@@ -1,15 +1,15 @@
 
-package university.academics;
+package university.people;
 
 public class Student extends Person {
-    private int rollNumber;
+    private String course;
 
-    Student(int rollNumber, String name, int age) {
-        super(name, age);
-        this.rollNumber = rollNumber;
+    public Student(String course, String name, int id) {
+        super(name, id);
+        this.course = course;
     }
 
     public void displayDetails() {
-        System.out.println("Roll No: " + rollNumber);
+        System.out.println("Course: " + course);
     }
 }

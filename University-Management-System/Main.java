@@ -6,7 +6,7 @@ import university.people.Teacher;
 
 public class Main {
     public static void main(String[] args) {
-        Student s = new Student(201);
-        Teacher t = new Teacher();
+        Student s = new Student(101);
+        
     }
 }
