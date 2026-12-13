@@ -8,7 +8,19 @@ class Animal {
     }
 }
 
-class 
+class Dog extends Animal {
+    @Override
+    public void makeSound() {
+        System.out.println("Dog barks...");
+    }
+}
+
+class Cat extends Animal {
+    @Override
+    public void makeSound() {
+        System.out.println("Cat meows...");
+    }
+}
 
 public class RunTime {
     public static void main(String[] args) {
