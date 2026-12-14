@@ -23,9 +23,5 @@ public class equals {
         System.out.println("first == third: " + (first == third));
         System.out.println("first.equals(third): " + (first.equals(third)));
 
-        System.out.println("first hashcode: " + first.hashCode());
-        System.out.println("first hashcode: " + second.hashCode());
-        System.out.println("first hashcode: " + third.hashCode());
-
     }
 }
