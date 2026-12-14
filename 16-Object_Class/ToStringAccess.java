@@ -14,7 +14,19 @@ class Person {
     }
 }
 
+class Student extends Person {
+    private int rollNumber;
 
+    Student(String name, int rollNumber) {
+        super(name);
+        this.rollNumber = rollNumber;
+    }
+
+    @Override
+    public String toString() {
+        return "Student{name='" + name + ", rollNumber=" + rollNumber + "'}";
+    }
+}
 
 public class ToStringAccess {
     public static void main(String[] args) {
