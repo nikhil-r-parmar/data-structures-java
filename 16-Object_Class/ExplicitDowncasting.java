@@ -31,5 +31,11 @@ public class ExplicitDowncasting {
         Student s = new Student(18, "Nikhil");
         Person p = s; // upercasting
 
+        Student s2 = (Student) p; // downcasting
+
+        System.out.println("Name: " + s2.name);
+        System.out.println("Roll Number: " + s2.rollNumber);
+
+
     }
 }
