@@ -13,6 +13,10 @@ class Student {
 
 public class hashCode {
     public static void main(String[] args) {
-        
+        Student first = new Student(18, "Nikhil");
+        Student second = new Student(77, "Khushi");
+
+        System.out.println("Students equal: " + (first.equals(second)));
+
     }
 }
