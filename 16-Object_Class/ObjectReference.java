@@ -14,6 +14,19 @@ class Student {
     }
 }
 
+class Teacher {
+    String subject;
+
+    Teacher(String subject) {
+        this.subject = subject;
+    }
+
+    @Override
+    public String toString() {
+        return "Teacher{subject='" + subject + "'}";
+    }
+}
+
 public class ObjectReference {
     public static void main(String[] args) {
         
