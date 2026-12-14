@@ -15,6 +15,7 @@ public class equals {
     public static void main(String[] args) {
         Student first = new Student(18, "Nikhil");
         Student second = new Student(18, "Nikhil");
+        Student third = new Student(first.rollNumber, first.name);
         
         System.out.println("first == second: " + (first == second));
         System.out.println("first.equals(second): " + (first.equals(second)));
