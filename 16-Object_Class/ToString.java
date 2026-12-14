@@ -2,9 +2,9 @@
 // Create a Student class whose objects produce readable information when printed directly.
 
 class Student {
-    int rollNumber;
-    String name;
-    double percentage;
+    private int rollNumber;
+    private String name;
+    private double percentage;
 
     Student(int roll, String name, double per) {
         rollNumber = roll;
