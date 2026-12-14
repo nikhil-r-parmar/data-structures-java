@@ -34,5 +34,11 @@ public class ObjectReference {
 
         System.out.println(s);
         System.out.println(t);
+
+        System.out.println("Student hashCode: " + s.hashCode());
+        System.out.println("Teacher hashCode: " + t.hashCode());
+
+        System.out.println("Objects Equal: " + (s.equals(t)));
+
     }
 }
