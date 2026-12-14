@@ -7,7 +7,14 @@ class Person {
     Person(String name) {
         this.name = name;
     }
+
+    @Override
+    public String toString() {
+        return "Person{name='" + name + "'}";
+    }
 }
+
+
 
 public class ToStringAccess {
     public static void main(String[] args) {
