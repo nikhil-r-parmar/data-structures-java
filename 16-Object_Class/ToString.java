@@ -11,6 +11,11 @@ class Student {
         this.name = name;
         percentage = per;
     }
+
+    @Override
+    public String toString() {
+        return "Student{rollNumber=" + rollNumber + ", name='" + name + "', percentage=" + percentage;
+    }
 }
 
 public class ToString {
