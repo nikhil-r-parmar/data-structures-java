@@ -14,7 +14,7 @@ class Student {
 
     @Override
     public String toString() {
-        return "Student{rollNumber=" + rollNumber + ", name='" + name + "', percentage=" + percentage;
+        return "Student{rollNumber=" + rollNumber + ", name='" + name + "', percentage=" + percentage + "}";
     }
 }
 
