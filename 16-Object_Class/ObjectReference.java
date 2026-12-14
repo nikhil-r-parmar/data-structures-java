@@ -29,6 +29,7 @@ class Teacher {
 
 public class ObjectReference {
     public static void main(String[] args) {
-        
+        Student s = new Student("Nikhil");
+        Teacher t = new Teacher("Kashmira Madam");
     }
 }
