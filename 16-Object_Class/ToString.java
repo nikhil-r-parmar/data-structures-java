@@ -6,7 +6,11 @@ class Student {
     String name;
     double percentage;
 
-    
+    Student(int roll, String name, double per) {
+        rollNumber = roll;
+        this.name = name;
+        percentage = per;
+    }
 }
 
 public class ToString {
