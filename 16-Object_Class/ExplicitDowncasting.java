@@ -17,6 +17,15 @@ class Student extends Person {
     }
 }
 
+class Teacher extends Person {
+    String subject;
+
+    Teacher(String subject, String name) {
+        super(name);
+        this.subject = subject;
+    }
+}
+
 public class ExplicitDowncasting {
     public static void main(String[] args) {
         
