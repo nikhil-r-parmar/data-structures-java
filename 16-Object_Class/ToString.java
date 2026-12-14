@@ -20,6 +20,7 @@ class Student {
 
 public class ToString {
     public static void main(String[] args) {
-        
+        Student s = new Student(18, "Nikhil", 85.5);
+        System.out.println(s);
     }
 }
