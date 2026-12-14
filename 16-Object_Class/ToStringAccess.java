@@ -24,7 +24,7 @@ class Student extends Person {
 
     @Override
     public String toString() {
-        return "Student{name='" + name + ", rollNumber=" + rollNumber + "'}";
+        return "Student{name='" + name + "', rollNumber=" + rollNumber + "}";
     }
 }
 
@@ -38,7 +38,7 @@ class Teacher extends Person {
 
     @Override
     public String toString() {
-        return "Teacher{name='" + name + ", Subject=" + subject + "'}";
+        return "Teacher{name='" + name + "', subject='" + subject + "'}";
     }
 }
 
@@ -50,6 +50,8 @@ public class ToStringAccess {
             new Teacher("Nikita", "Java")
         };
 
-        
+        for (Person p : persons) {
+            System.out.println(p);
+        }
     }
 }
