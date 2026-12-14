@@ -17,6 +17,9 @@ public class hashCode {
         Student second = new Student(77, "Khushi");
 
         System.out.println("Students equal: " + (first.equals(second)));
+        System.out.println("First hashCode: " + first.hashCode());
+        System.out.println("Second hashCode: " + second.hashCode());
+        System.out.println("hash codes equal: " + ((first.hashCode).equals(second.hashCode())));
 
     }
 }
