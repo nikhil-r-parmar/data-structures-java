@@ -28,6 +28,20 @@ class Student extends Person {
     }
 }
 
+class Teacher extends Person {
+    private String subject;
+
+    Teacher(String name, String subject) {
+        super(name);
+        this.subject = subject;
+    }
+
+    @Override
+    public String toString() {
+        return "Teacher{name='" + name + ", Subject=" + subject + "'}";
+    }
+}
+
 public class ToStringAccess {
     public static void main(String[] args) {
         
