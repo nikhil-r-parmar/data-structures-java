@@ -28,6 +28,8 @@ class Teacher extends Person {
 
 public class ExplicitDowncasting {
     public static void main(String[] args) {
-        
+        Student s = new Student(18, "Nikhil");
+        Person p = s; // upercasting
+
     }
 }
