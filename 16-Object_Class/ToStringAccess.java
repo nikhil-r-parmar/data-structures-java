@@ -44,6 +44,12 @@ class Teacher extends Person {
 
 public class ToStringAccess {
     public static void main(String[] args) {
+        Person[] persons = {
+            new Person("Nikhil"),
+            new Student("Aarav", 102),
+            new Teacher("Nikita", "Java")
+        };
+
         
     }
 }
