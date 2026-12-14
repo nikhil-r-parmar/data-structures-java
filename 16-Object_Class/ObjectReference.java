@@ -32,13 +32,16 @@ public class ObjectReference {
         Student s = new Student("Nikhil");
         Teacher t = new Teacher("Kashmira Madam");
 
-        System.out.println(s);
-        System.out.println(t);
+        Object obj1 = s;
+        Object obj2 = t;
 
-        System.out.println("Student hashCode: " + s.hashCode());
-        System.out.println("Teacher hashCode: " + t.hashCode());
+        System.out.println(obj1);
+        System.out.println(obj2);
 
-        System.out.println("Objects Equal: " + (s.equals(t)));
+        System.out.println("Student hashCode: " + obj1.hashCode());
+        System.out.println("Teacher hashCode: " + obj2.hashCode());
+
+        System.out.println("Objects Equal: " + (obj1.equals(obj2)));
 
     }
 }
