@@ -1,0 +1,15 @@
+
+// - Downcasting without checking the actual object type can cause ClassCastException.
+// - instanceof checks whether an object belongs to a particular class or its subclass.
+// - It returns true or false.
+// - Use it before downcasting when the object's actual type is uncertain.
+// - null instanceof Student returns false.
+
+
+
+
+public class SafeDowncastng {
+    public static void main(String[] args) {
+        
+    }
+}
