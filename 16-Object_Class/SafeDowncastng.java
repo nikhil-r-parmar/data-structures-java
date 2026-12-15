@@ -33,6 +33,10 @@ class Teacher extends Person {
 
 public class SafeDowncastng {
     public static void main(String[] args) {
-        
+        Student s = new Student(18,"Nikhil");
+        Teacher t = new Teacher("Java", "Niita Desai");
+
+        Person[] p = {s, t};
+
     }
 }
