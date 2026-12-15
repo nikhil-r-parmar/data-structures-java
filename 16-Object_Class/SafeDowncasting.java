@@ -31,12 +31,20 @@ class Teacher extends Person {
     }
 }
 
-public class SafeDowncastng {
+public class SafeDowncasting {
     public static void main(String[] args) {
         Student s = new Student(18,"Nikhil");
         Teacher t = new Teacher("Java", "Niita Desai");
 
         Person[] p = {s, t};
+
+        for(Person person : p) {
+            if(person instanceof Student) {
+                Student student = (Student) person;
+
+                System.out.println("Student: " + student.name + ", Roll Number: " + student.rollNumber);
+            }
+        }
 
     }
 }
