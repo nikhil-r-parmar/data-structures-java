@@ -43,6 +43,9 @@ public class SafeDowncasting {
                 Student student = (Student) person;
 
                 System.out.println("Student: " + student.name + ", Roll Number: " + student.rollNumber);
+            } else {
+
+                System.out.println("Teacher: " + t.name + ", Subject: " + t.subject);
             }
         }
 
