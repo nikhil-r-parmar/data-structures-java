@@ -13,6 +13,15 @@ class Person {
     }
 }
 
+class Student extends Person {
+    int rollNumber;
+
+    Student(int roll, String name) {
+        super(name);
+        rollNumber = roll;
+    }
+}
+
 public class SafeDowncastng {
     public static void main(String[] args) {
         
