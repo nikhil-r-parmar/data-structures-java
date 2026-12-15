@@ -5,8 +5,13 @@
 // - Use it before downcasting when the object's actual type is uncertain.
 // - null instanceof Student returns false.
 
+class Person {
+    String name;
 
-
+    Person(String name) {
+        this.name = name;
+    }
+}
 
 public class SafeDowncastng {
     public static void main(String[] args) {
