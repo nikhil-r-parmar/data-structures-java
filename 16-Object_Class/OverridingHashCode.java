@@ -23,6 +23,11 @@ class Student {
         return false;
     }
 
+    @Override
+    public int hashCode() {
+        return 31 * rollNumber + name.hashCode();
+    }
+
 }
 
 public class OverridingHashCode {
