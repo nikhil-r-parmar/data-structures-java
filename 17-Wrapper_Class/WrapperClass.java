@@ -40,7 +40,25 @@ public class WrapperClass {
 
 
         // explicit unboxing
+        byte var111 = var11.byteValue();
+        short var222 = var22.shortValue();
+        int var333 = var33.intValue();
+        long var444 = var44.longValue();
+        float var555 = var55.floatValue();
+        double var666 = var66.doubleValue();
+        char var777 = var77.charValue();
+        boolean var888 = var88.booleanValue();
 
+        System.out.println("\nExplicit Unboxing: ");
+        System.out.println(var111);
+        System.out.println(var222);
+        System.out.println(var333);
+        System.out.println(var444);
+        System.out.println(var555);
+        System.out.println(var666);
+        System.out.println(var777);
+        System.out.println(var888);
+        
 
     }    
 }
