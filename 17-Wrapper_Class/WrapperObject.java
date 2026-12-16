@@ -17,5 +17,10 @@ public class WrapperObject {
         Integer downcasted = (Integer) ref1;
         System.out.println("Integer primitive value: " + (downcasted.intValue()));
 
+        System.out.println("Second is Double: " + (var2 instanceof Double));
+
+        Double downDouble = (Double) var2;
+        System.out.println("Double primitive value: " + downDouble.doubleValue());
+
     }
 }
