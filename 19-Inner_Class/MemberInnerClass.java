@@ -23,7 +23,8 @@ class College {
         }
 
         public void displayDetails() {
-            
+            System.out.println("College Name: " + collegeName);
+            System.out.println("Student Name: " + studentName);
         }
     }
 }
