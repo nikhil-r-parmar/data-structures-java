@@ -32,6 +32,10 @@ class Student {
 
 public class OverridingHashCode {
     public static void main(String[] args) {
+        Student s1 = new Student(18, "Nikhil");
+        Student s2 = new Student(18, "Nikhil");
+
+        Student s3 = new Student(19, "Aarav");
         
     }
 }
