@@ -9,5 +9,10 @@ public class WrapperObject {
         System.out.println("Integer Object: " + var1);
         System.out.println("Double Object: " + var2);
 
+        Object ref1 = var1;
+        Object ref2 = var2;
+
+        System.out.println("First is Integer: " + (ref1 instanceof Integer));
+
     }
 }
