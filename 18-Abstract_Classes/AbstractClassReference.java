@@ -25,6 +25,16 @@ class Car extends Vehicle{
     }
 }
 
+class Bike extends Vehicle{
+    Bike(String brand) {
+        super(brand);
+    }
+
+    public void startEngine() {
+        System.out.println("Bike engine started...");
+    }
+}
+
 
 public class AbstractClassReference {
     public static void main(String[] args) {
