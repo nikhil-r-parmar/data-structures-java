@@ -14,6 +14,12 @@ abstract class Shape {
     }
 }
 
+class Rectangle extends Shape {
+    int length, width;
+    
+}
+
+
 public class AbstractClass {
     public static void main(String[] args) {
         
