@@ -15,8 +15,8 @@ abstract class Vehicle {
     }
 }
 
-class Brand extends Vehicle{
-    Brand(String brand) {
+class Car extends Vehicle{
+    Car(String brand) {
         super(brand);
     }
 
