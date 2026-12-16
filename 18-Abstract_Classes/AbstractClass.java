@@ -6,6 +6,14 @@
 // - An abstract method has no method body.
 // - A concrete subclass must implement all inherited abstract methods.
 
+abstract class Shape {
+    public abstract int calculateArea();
+
+    public void display() {
+        System.out.println("Calculating area...");
+    }
+}
+
 public class AbstractClass {
     public static void main(String[] args) {
         
