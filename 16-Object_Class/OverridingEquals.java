@@ -11,8 +11,8 @@ class Student {
     }
 
     @Override
-    public boolean equals(Student obj) {
-        return (obj.rollNumber == rollNumber && this.name == obj.name);
+    public boolean equals(Object obj) {
+        return this == obj;
     }
 
 }
@@ -23,6 +23,10 @@ public class OverridingEquals {
         Student s2 = new Student(18, "Nikhil");
 
         Student s3 = new Student(19, "Aarav");
+
+        System.out.println(s1.equals(s2));
+        System.out.println(s1.equals(s3));
+        System.out.println(s1.equals(null));
 
     }
 }
