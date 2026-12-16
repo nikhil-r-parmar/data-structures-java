@@ -64,6 +64,10 @@ public class WrapperClass {
         int value = 18;
         Integer boxed = value;
         System.out.println("\nAutoboxing: " + boxed); 
+
+        // auto unboxing
+        int unboxed = boxed;
+        System.out.println("\nAuto-unboxing: " + unboxed); 
         
 
     }    
