@@ -58,6 +58,12 @@ public class WrapperClass {
         System.out.println(var666);
         System.out.println(var777);
         System.out.println(var888);
+
+
+        // auto boxing
+        int value = 18;
+        Integer boxed = value;
+        System.out.println("\nAutoboxing: " + boxed); 
         
 
     }    
