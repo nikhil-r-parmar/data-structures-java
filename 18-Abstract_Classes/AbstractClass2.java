@@ -34,6 +34,22 @@ class FullTimeEmployee extends Employee {
 }
 
 
+class PartTimeEmployee extends Employee {
+    double hourlyRate;
+    int hoursWorked;
+
+    PartTimeEmployee(String name, int empId, double hourRate, int hourWorked) {
+        super(name, empId);
+        hourlyRate = hourRate;
+        hoursWorked = hourWorked;
+    }
+
+    public double calculateSalary() {
+        return hourlyRate * hoursWorked;
+    }
+}
+
+
 public class AbstractClass2 {
     public static void main(String[] args) {
         
