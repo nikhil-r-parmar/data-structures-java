@@ -43,6 +43,11 @@ class Square extends Shape {
 
 public class AbstractClass {
     public static void main(String[] args) {
+        Rectangle r = new Rectangle(10, 5);
+        r.display();
+
+        Square s = new Square(4);
+        s.display();
         
     }
 }
