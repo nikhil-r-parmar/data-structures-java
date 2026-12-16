@@ -14,5 +14,8 @@ public class WrapperObject {
 
         System.out.println("First is Integer: " + (ref1 instanceof Integer));
 
+        Integer downcasted = (Integer) ref1;
+        System.out.println("Integer primitive value: " + (downcasted.intValue()));
+
     }
 }
