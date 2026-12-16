@@ -16,7 +16,16 @@ abstract class Shape {
 
 class Rectangle extends Shape {
     int length, width;
-    
+
+    Rectangle(int length, int width) {
+        this.length = length;
+        this.width = width;
+    }
+
+    public int calculateArea() {
+        return length * width;
+    }
+
 }
 
 
