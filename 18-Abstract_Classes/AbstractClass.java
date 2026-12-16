@@ -45,9 +45,11 @@ public class AbstractClass {
     public static void main(String[] args) {
         Rectangle r = new Rectangle(10, 5);
         r.display();
+        System.out.println("Rectangle Area: " + r.calculateArea());
 
         Square s = new Square(4);
         s.display();
+        System.out.println("Square Area: " + s.calculateArea());
         
     }
 }
