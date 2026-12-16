@@ -1,0 +1,14 @@
+
+// - A member inner class is declared inside another class, outside its methods.
+// - It is a non-static class.
+// - It can directly access private members of its outer class.
+// - Each inner-class object is associated with an outer-class object.
+// - You can create an inner object from outside using an outer object.
+
+// Create a College class containing a member inner class named Student.
+
+public class MemberInnerClass {
+    public static void main(String[] args) {
+        
+    }
+}
