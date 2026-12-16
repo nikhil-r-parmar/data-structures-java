@@ -33,6 +33,10 @@ class College {
 public class MemberInnerClass {
     public static void main(String[] args) {
         College clg = new College("KSV");
+
+        College.Student s = new College.Student("Nikhil");
+
+        s.displayDetails();
         
     }
 }
