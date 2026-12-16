@@ -36,6 +36,12 @@ public class OverridingHashCode {
         Student s2 = new Student(18, "Nikhil");
 
         Student s3 = new Student(19, "Aarav");
-        
+
+        System.out.println(s1.equals(s2));
+        System.out.println(s1.hashCode());
+        System.out.println(s2.hashCode());
+        System.out.println(s1.hashCode() == s2.hashCode());
+
+
     }
 }
