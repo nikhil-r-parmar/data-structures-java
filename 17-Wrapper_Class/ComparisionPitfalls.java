@@ -15,6 +15,9 @@ public class ComparisionPitfalls {
         System.out.println("200 using ==: " + (obj3 == obj4));
         System.out.println("200 using equals(): " + (obj3.equals(obj4)));
 
+        Integer obj5 = null;
+        System.out.println("Null wrapper: " + (obj5 == null));
+
         
     }
 }
