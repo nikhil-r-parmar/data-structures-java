@@ -1,6 +1,20 @@
 
 // Abstract Class with an Array of References
 
+abstract class Appliance {
+    String name;
+
+    Appliance(String name) {
+        this.name = name;
+    }
+
+    public abstract void turnOn();
+
+    public void displayName() {
+        System.out.println("Appliance: " + name);
+    }
+}
+
 public class WithArray {
     public static void main(String[] args) {
         
