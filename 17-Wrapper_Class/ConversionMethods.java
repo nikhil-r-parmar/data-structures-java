@@ -7,7 +7,9 @@ public class ConversionMethods {
         System.out.println("Parsed Double: " + Double.parseDouble("45.75"));
         System.out.println("Integer Object: " + Integer.valueOf("500"));
         System.out.println("Integer to String: " + Integer.toString(18));
-        
+
+        System.out.println("Integer MIN_VALUE: " + Integer.MIN_VALUE);
+        System.out.println("Integer MIN_VALUE: " + Integer.MAX_VALUE);
 
     }
 }
