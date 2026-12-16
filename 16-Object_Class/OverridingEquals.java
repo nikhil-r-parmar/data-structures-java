@@ -12,7 +12,15 @@ class Student {
 
     @Override
     public boolean equals(Object obj) {
-        return this == obj;
+        if(this == obj) {
+            return true;
+
+        } else if (obj instanceof Student) {
+            Student s = (Student) obj;
+            return (s.rollNumber == this.rollNumber && (s.name).equals(this.name));
+        }
+
+        return false;
     }
 
 }
