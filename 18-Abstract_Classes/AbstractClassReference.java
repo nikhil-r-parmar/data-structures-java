@@ -38,6 +38,9 @@ class Bike extends Vehicle{
 
 public class AbstractClassReference {
     public static void main(String[] args) {
+        Vehicle vehicle = new Car("Toyota");
+        vehicle.displayBreand();
+        vehicle.startEngine();
         
     }
 }
