@@ -15,6 +15,16 @@ abstract class Appliance {
     }
 }
 
+class WashingMachine extends Appliance {
+    WashingMachine(String name) {
+        super(name);
+    }
+
+    public void turnOn() {
+        System.out.println("Washing machine is running");
+    }
+}
+
 public class WithArray {
     public static void main(String[] args) {
         
