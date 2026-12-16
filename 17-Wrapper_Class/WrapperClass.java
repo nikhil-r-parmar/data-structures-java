@@ -19,14 +19,28 @@ public class WrapperClass {
         boolean var8 = true;
 
         // explicit boxing
-        Byte var11 = var1;
-        Short var22 = var2;
-        Integer var33 = var3;
-        Long var44 = var4;
-        Float var55 = var5;
-        Double var66 = var6;
-        Character var77 = var7;
-        Boolean var88 = var8;
+        Byte var11 = Byte.valueOf(var1);
+        Short var22 = Short.valueOf(var2);
+        Integer var33 = Integer.valueOf(var3);
+        Long var44 = Long.valueOf(var4);
+        Float var55 = Float.valueOf(var5);
+        Double var66 = Double.valueOf(var6);
+        Character var77 = Character.valueOf(var7);
+        Boolean var88 = Boolean.valueOf(var8);
+
+        System.out.println("Explicit Boxing: ");
+        System.out.println(var11);
+        System.out.println(var22);
+        System.out.println(var33);
+        System.out.println(var44);
+        System.out.println(var55);
+        System.out.println(var66);
+        System.out.println(var77);
+        System.out.println(var88);
+
+
+        // explicit unboxing
+
 
     }    
 }
