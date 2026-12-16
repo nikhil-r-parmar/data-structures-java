@@ -52,7 +52,7 @@ class PartTimeEmployee extends Employee {
 
 public class AbstractClass2 {
     public static void main(String[] args) {
-        FullTimeEmployee ftEmp = new FullTimeEmployee("Nikhil", q01, 30000);
+        FullTimeEmployee ftEmp = new FullTimeEmployee("Nikhil", 101, 30000);
         PartTimeEmployee ptEmp = new PartTimeEmployee("Aarav", 102, 200, 40);
 
         ftEmp.displayDetails();
