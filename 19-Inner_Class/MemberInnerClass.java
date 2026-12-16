@@ -16,7 +16,15 @@ class College {
     }
 
     class Student {
-        
+        private String studentName;
+
+        Student(String sname) {
+            studentName = sname;
+        }
+
+        public void displayDetails() {
+            
+        }
     }
 }
 
