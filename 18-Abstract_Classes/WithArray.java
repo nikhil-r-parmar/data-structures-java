@@ -42,6 +42,11 @@ public class WithArray {
             new Refrigerator("Samsung Refrigerator"),
             new WashingMachine("Whirlpool Washing Machine")
         };
+
+        for(Appliance appliance : appliances) {
+            appliance.displayName();
+            appliance.turnOn();
+        }
         
     }
 }
