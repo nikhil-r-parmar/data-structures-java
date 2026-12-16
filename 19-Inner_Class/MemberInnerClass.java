@@ -7,6 +7,20 @@
 
 // Create a College class containing a member inner class named Student.
 
+
+class College {
+    String collegeName;
+
+    College(String name) {
+        collegeName = name;
+    }
+
+    class Student {
+        
+    }
+}
+
+
 public class MemberInnerClass {
     public static void main(String[] args) {
         
