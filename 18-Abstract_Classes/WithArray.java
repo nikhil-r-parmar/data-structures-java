@@ -37,6 +37,11 @@ class Refrigerator extends Appliance {
 
 public class WithArray {
     public static void main(String[] args) {
+        Appliance[] appliances = {
+            new WashingMachine("LG Washing Machine"),
+            new Refrigerator("Samsung Refrigerator"),
+            new WashingMachine("Whirlpool Washing Machine")
+        };
         
     }
 }
