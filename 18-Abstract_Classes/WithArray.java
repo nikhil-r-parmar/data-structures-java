@@ -25,6 +25,16 @@ class WashingMachine extends Appliance {
     }
 }
 
+class Refrigerator extends Appliance {
+    Refrigerator(String name) {
+        super(name);
+    }
+
+    public void turnOn() {
+        System.out.println("Refrigerator is cooling");
+    }
+}
+
 public class WithArray {
     public static void main(String[] args) {
         
