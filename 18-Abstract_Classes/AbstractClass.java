@@ -28,6 +28,18 @@ class Rectangle extends Shape {
 
 }
 
+class Square extends Shape {
+    int side;
+
+    Square(int side) {
+        this.side = side;
+    }
+
+    public int calculateArea() {
+        return side * side;
+    }
+}
+
 
 public class AbstractClass {
     public static void main(String[] args) {
