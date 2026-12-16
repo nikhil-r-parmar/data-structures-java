@@ -41,6 +41,10 @@ public class AbstractClassReference {
         Vehicle vehicle = new Car("Toyota");
         vehicle.displayBreand();
         vehicle.startEngine();
+
+        Vehicle vehicle2 = new Bike("Honda");
+        vehicle2.displayBreand();
+        vehicle2.startEngine();
         
     }
 }
