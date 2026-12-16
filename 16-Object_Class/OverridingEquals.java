@@ -10,6 +10,11 @@ class Student {
         this.name = name;
     }
 
+    @Override
+    public boolean equals(Student obj) {
+        return (obj.rollNumber == rollNumber && this.name == obj.name);
+    }
+
 }
 
 public class OverridingEquals {
