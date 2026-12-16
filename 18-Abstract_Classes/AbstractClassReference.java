@@ -15,6 +15,17 @@ abstract class Vehicle {
     }
 }
 
+class Brand extends Vehicle{
+    Brand(String brand) {
+        super(brand);
+    }
+
+    public void startEngine() {
+        System.out.println("Car engine started...");
+    }
+}
+
+
 public class AbstractClassReference {
     public static void main(String[] args) {
         
