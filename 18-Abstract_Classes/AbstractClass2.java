@@ -4,7 +4,12 @@
 class Employee {
     String name;
     int employeeId;
-    
+
+    Employee(String name, int empID) {
+        this.name = name;
+        employeeId = empID;
+    }
+
 }
 
 public class AbstractClass2 {
