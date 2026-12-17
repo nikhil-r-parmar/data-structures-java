@@ -26,6 +26,7 @@ public class AnonymousInnerAbstract {
         };
 
         notify.displayReceiver();
+        notify.send();
         
     }
 }
