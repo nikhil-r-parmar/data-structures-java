@@ -30,5 +30,8 @@ public class MultipleInner {
     public static void main(String[] args) {
         Department dept = new Department("Computer Science");
         Department dept2 = new Department("Information Technology");
+
+        Department.Employee emp1 = dept.new Employee("Nikhil");
+        Department.Employee emp2 = dept.new Employee("Aarav");
     }
 }
