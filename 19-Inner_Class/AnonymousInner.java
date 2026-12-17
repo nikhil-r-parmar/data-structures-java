@@ -5,7 +5,11 @@
 // - You can override a method directly inside its body.
 // - It is useful when you need a one-time customized implementation.
 
-
+class Greeting {
+    public void sayHello() {
+        System.out.println("Hello from Greeting");
+    }
+}
 
 public class AnonymousInner {
     public static void main(String[] args) {
