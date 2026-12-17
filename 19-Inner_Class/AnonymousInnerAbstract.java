@@ -24,6 +24,8 @@ public class AnonymousInnerAbstract {
                 System.out.println("Notification send successfully");
             }
         };
+
+        notify.displayReceiver();
         
     }
 }
