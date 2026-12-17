@@ -13,6 +13,14 @@ class Greeting {
 
 public class AnonymousInner {
     public static void main(String[] args) {
+        Greeting greet = new Greeting() {
+            @Override
+            public void sayHello() {
+                System.out.println("Hello from Anonymous Inner Class");
+            }
+        };
+
+        greet.sayHello();
         
     }
 }
