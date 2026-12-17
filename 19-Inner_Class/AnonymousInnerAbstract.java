@@ -7,6 +7,12 @@ abstract class Notification {
     Notification(String receiver) {
         this.receiver = receiver;
     }
+
+    public abstract void send();
+
+    public void displayReceiver() {
+        System.out.println("Receiver: " + receiver);
+    }
 }
 
 public class AnonymousInnerAbstract {
