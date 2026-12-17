@@ -15,6 +15,11 @@ class University {
         Student(String name) {
             this.name = name;
         }
+
+        public void displayDetails() {
+            System.out.println("University: " + University.this.name);
+            System.out.println("Student: " + this.name);
+        }
     }
 }
 
