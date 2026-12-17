@@ -17,7 +17,10 @@ class Department {
             employeeName = empName;
         }
 
-        
+        public void displayDetails() {
+            System.out.println("Department: " + departmentName);
+            System.out.println("Employee Name: " + employeeName);
+        }
     }
 }
 
