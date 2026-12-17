@@ -28,6 +28,7 @@ class Department {
 
 public class MultipleInner {
     public static void main(String[] args) {
-        
+        Department dept = new Department("Computer Science");
+        Department dept2 = new Department("Information Technology");
     }
 }
