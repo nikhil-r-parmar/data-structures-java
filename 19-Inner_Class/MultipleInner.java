@@ -9,7 +9,19 @@ class Department {
     Department(String name) {
         departmentName = name;
     }
+
+    class Employee {
+        String employeeName;
+
+        Employee(String empName) {
+            employeeName = empName;
+        }
+
+        
+    }
 }
+
+
 
 public class MultipleInner {
     public static void main(String[] args) {
