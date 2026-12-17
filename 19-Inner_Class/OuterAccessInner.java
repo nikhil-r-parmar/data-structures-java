@@ -25,6 +25,10 @@ class University {
 
 public class OuterAccessInner {
     public static void main(String[] args) {
+        University uni = new University("KSV");
+        University.Student stu = uni.new Student("Nikhil");
+
+        stu.displayDetails();
         
     }
 }
