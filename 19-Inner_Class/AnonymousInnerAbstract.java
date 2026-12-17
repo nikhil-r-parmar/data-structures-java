@@ -17,6 +17,13 @@ abstract class Notification {
 
 public class AnonymousInnerAbstract {
     public static void main(String[] args) {
+
+        Notification notify = new Notification("Nikhil") {
+            @Override
+            public void send() {
+                System.out.println("Notification send successfully");
+            }
+        };
         
     }
 }
