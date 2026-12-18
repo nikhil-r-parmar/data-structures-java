@@ -23,6 +23,10 @@ class Freelancer implements Payable {
 
 public class InterfaceVsAbstract {
     public static void main(String[] args) {
-        
+        Employee emp = new Employee();
+        Freelancer freelance = new Freelancer();
+
+        emp.calculatePayment();
+        freelance.calculatePayment();
     }
 }
