@@ -25,9 +25,11 @@ public class ScannerInput {
         System.out.print("Enrolled? : ");
         boolean isEnrolled = sc.nextBoolean();
 
-        System.out.println(name);
-        System.out.println(age);
-        System.out.println(cgpa);
-        System.out.println(isEnrolled);
+        System.out.println("Student Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("CGPA: " + cgpa);
+        System.out.println("Enrolled: " + isEnrolled);
+
+        sc.close();
     }
 }
