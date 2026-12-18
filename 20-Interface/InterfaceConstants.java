@@ -6,6 +6,10 @@ interface University {
     int ESTABLISHED_YEAR = 2007;
 }
 
+class UniversityInfo implements University {
+    
+}
+
 public class InterfaceConstants {
     public static void main(String[] args) {
         
