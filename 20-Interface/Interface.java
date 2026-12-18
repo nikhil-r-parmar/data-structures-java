@@ -23,6 +23,10 @@ class SMSSender implements MessageSender {
 
 public class Interface {
     public static void main(String[] args) {
-        
+        EmailSender email = new EmailSender();
+        SMSSender sms = new SMSSender();
+
+        email.send();
+        sms.send();
     }
 }
