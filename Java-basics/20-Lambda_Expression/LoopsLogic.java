@@ -9,6 +9,16 @@ interface NumberProcessor {
 
 public class LoopsLogic {
     public static void main(String[] args) {
+        NumberProcessor num = limit -> {
+            int sum = 0;
+
+            for(int i=1; i<=limit; i++) {
+                sum += i;
+            }
+
+            return sum;
+        };
+
         
     }
 }
