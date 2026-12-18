@@ -8,6 +8,8 @@ interface NamePrinter {
 
 public class SingleParameter {
     public static void main(String[] args) {
-        
+        NamePrinter name = () -> System.out.println("Hello, " + name);
+
+        name.printName("Nikhil");
     }
 }
