@@ -8,6 +8,8 @@ interface Welcome {
 
 public class Lambda {
     public static void main(String[] args) {
-        
+        Welcome wc = () -> System.out.println("Welcome to Java Lambdas");
+
+        wc.greet();
     }
 }
