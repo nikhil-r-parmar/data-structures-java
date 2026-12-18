@@ -9,6 +9,25 @@ interface Vehicle {
     }
 }
 
+class Car implements Vehicle {
+    @Override
+    public void start() {
+        System.out.println("Vehicle Started");
+    }
+}
+
+class Bike implements Vehicle {
+    @Override
+    public void start() {
+        System.out.println("Bike Started");
+    }
+
+    @Override
+    public void stop() {
+        System.out.println("Bike Stopped");
+    }
+}
+
 public class DefaultMethod {
     public static void main(String[] args) {
         
