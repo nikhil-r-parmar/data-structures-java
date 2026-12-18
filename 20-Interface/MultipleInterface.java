@@ -25,6 +25,9 @@ class SmartPhone implements Camera, musicPlayer {
 
 public class MultipleInterface {
     public static void main(String[] args) {
-        
+        SmartPhone phone = new SmartPhone();
+
+        phone.takePhoto();
+        phone.playMusic();
     }
 }
