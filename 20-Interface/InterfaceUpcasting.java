@@ -6,6 +6,20 @@ interface Payment {
     void pay();
 }
 
+class CreditCard implements Payment{
+    @Override
+    public void pay() {
+        System.out.println("Paymend done using credit card");
+    }
+}
+
+class UPI implements Payment{
+    @Override
+    public void pay() {
+        System.out.println("Paymend done using UPI");
+    }
+}
+
 public class InterfaceUpcasting {
     public static void main(String[] args) {
         
