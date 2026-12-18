@@ -3,7 +3,7 @@
 
 interface StudentOperations {
     void study();
-    void attendLacture();
+    void attendLecture();
 }
 
 class Student implements StudentOperations {
@@ -11,13 +11,16 @@ class Student implements StudentOperations {
         System.out.println("Student is studying");
     }
 
-    public void attendLacture() {
-        System.out.println("Student is attending lacture");
+    public void attendLecture() {
+        System.out.println("Student is attending lecture");
     }
 }
 
 public class NormalInterface {
     public static void main(String[] args) {
-        
+        Student stu = new Student();
+
+        stu.study();
+        stu.attendLecture();
     }    
 }
