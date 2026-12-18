@@ -10,7 +10,7 @@ interface DiscountCalculator {
 
 public class ExplicitParameters {
     public static void main(String[] args) {
-        DiscountCalculator discount = (price, discountPercentage) -> {
+        DiscountCalculator discount = (double price,double discountPercentage) -> {
             return price - (price * discountPercentage) / 100;
         };
 
