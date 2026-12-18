@@ -10,15 +10,10 @@ interface Calculator {
 }
 
 
-class Bike implements Vehicle {
+class BasicCalculator implements Calculator {
     @Override
-    public void start() {
-        System.out.println("Bike Started");
-    }
-
-    @Override
-    public void stop() {
-        System.out.println("Bike Stopped");
+    public void add(int a, int b) {
+        System.out.println("Addition: " + (a+b));
     }
 }
 
