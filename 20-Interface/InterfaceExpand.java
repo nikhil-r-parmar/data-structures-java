@@ -7,7 +7,19 @@ interface BaseVehicle {
 }
 
 interface AdvancedVehicle extends BaseVehicle {
-    void enableHPS();
+    void enableGPS();
+}
+
+class SmartCar implements AdvancedVehicle {
+    @Override
+    public void start() {
+        System.out.println("Vehicle Started");
+    }
+
+    @Override
+    public void enableGPS() {
+        System.out.println("GPS enabled");
+    }
 }
 
 public class InterfaceExpand {
