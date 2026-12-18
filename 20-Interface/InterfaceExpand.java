@@ -24,6 +24,8 @@ class SmartCar implements AdvancedVehicle {
 
 public class InterfaceExpand {
     public static void main(String[] args) {
-        
+        SmartCar car = new SmartCar();
+        car.start();
+        car.enableGPS();
     }
 }
