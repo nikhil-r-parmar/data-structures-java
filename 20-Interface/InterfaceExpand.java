@@ -2,18 +2,18 @@
 // Create two interfaces named BasicVehicle and AdvancedVehicle.
 // AdvancedVehicle must extend BasicVehicle.
 
-interface BaseVehicle {
+interface BasicVehicle {
     void start();
 }
 
-interface AdvancedVehicle extends BaseVehicle {
+interface AdvancedVehicle extends BasicVehicle {
     void enableGPS();
 }
 
 class SmartCar implements AdvancedVehicle {
     @Override
     public void start() {
-        System.out.println("Vehicle Started");
+        System.out.println("Vehicle started");
     }
 
     @Override
