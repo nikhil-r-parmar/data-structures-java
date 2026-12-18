@@ -4,7 +4,7 @@
 // Each class must provide its own implementation of send().
 
 interface MessageSender {
-    
+    public void send();
 }
 
 public class Interface {
