@@ -19,6 +19,6 @@ public class LoopsLogic {
             return sum;
         };
 
-        
+        System.out.println("Sum from 1 to 5: " + num.calculateSum(5));
     }
 }
