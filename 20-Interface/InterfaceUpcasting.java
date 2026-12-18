@@ -22,6 +22,8 @@ class UPI implements Payment{
 
 public class InterfaceUpcasting {
     public static void main(String[] args) {
+        Payment pay = new CreditCard();
+        Payment pay2 = new UPI();
         
     }
 }
