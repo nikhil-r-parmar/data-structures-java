@@ -7,6 +7,20 @@ interface Payable {
     void calculatePayment();
 }
 
+class Employee implements Payable {
+    @Override
+    public void calculatePayment() {
+        System.out.println("Employee payment calculated");
+    }
+}
+
+class Freelancer implements Payable {
+    @Override
+    public void calculatePayment() {
+        System.out.println("Freelancer payment calculated");
+    }
+}
+
 public class InterfaceVsAbstract {
     public static void main(String[] args) {
         
