@@ -19,14 +19,10 @@ class BasicCalculator implements Calculator {
 
 public class StaticMethod {
     public static void main(String[] args) {
-        Car car = new Car();
-        Bike bike = new Bike();
+        BasicCalculator calc = new BasicCalculator();
 
-        car.start();
-        car.stop();
-
-        bike.start();
-        bike.stop();
+        calc.add(10, 20);
+        Calculator.showInfo();
 
     }    
 }
