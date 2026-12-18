@@ -8,8 +8,12 @@ interface DiscountCalculator {
     double calculateDiscount(double price, double discountPercentage);
 }
 
-public class ExplicitParametes {
+public class ExplicitParameters {
     public static void main(String[] args) {
-        
+        DiscountCalculator discount = (price, discountPercentage) -> {
+            return price - (price * discountPercentage) / 100;
+        };
+
+        System.out.println("Final Price: " +discount.calculateDiscount(1000, 10));
     }
 }
