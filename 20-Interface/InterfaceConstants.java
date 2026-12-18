@@ -7,11 +7,14 @@ interface University {
 }
 
 class UniversityInfo implements University {
-    
+
 }
 
 public class InterfaceConstants {
     public static void main(String[] args) {
-        
+
+        System.out.println("University: " + UniversityInfo.NAME);
+        System.out.println("Established Year: " + UniversityInfo.ESTABLISHED_YEAR);
+
     }
 }
