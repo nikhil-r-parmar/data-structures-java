@@ -3,6 +3,16 @@
 // A marker interface contains no methods or constants.
 // Its purpose is to mark a class as belonging to a particular category.
 
-public class MarkerInterface {
+interface Printable {
+
+}
+
+class Document implements Printable {
     
+}
+
+public class MarkerInterface {
+    public static void main(String[] args) {
+        
+    }
 }
