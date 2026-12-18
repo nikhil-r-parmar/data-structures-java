@@ -1,20 +1,14 @@
 
 // An interface can contain a default method with a method body.
 
-interface Vehicle {
-    void start();
+interface Calculator {
+    void add(int a, int b);
 
-    default void stop() {
-        System.out.println("Vehicle Stopped");
+    static void showInfo() {
+        System.out.println("Simple Calculator");
     }
 }
 
-class Car implements Vehicle {
-    @Override
-    public void start() {
-        System.out.println("Vehicle Started");
-    }
-}
 
 class Bike implements Vehicle {
     @Override
