@@ -3,6 +3,10 @@
 
 // An abstract class is useful when related classes share common state or implementation.
 
+interface Payable {
+    void calculatePayment();
+}
+
 public class InterfaceVsAbstract {
     public static void main(String[] args) {
         
