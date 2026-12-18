@@ -8,11 +8,12 @@ interface Printable {
 }
 
 class Document implements Printable {
-    
+
 }
 
 public class MarkerInterface {
     public static void main(String[] args) {
-        
+        Document doc = new Document();
+        System.out.println("Document is marked as Printable");
     }
 }
