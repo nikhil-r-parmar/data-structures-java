@@ -13,6 +13,7 @@ public class ScannerMethods {
 
         if (sc.hasNextInt()) {
             int age = sc.nextInt();
+            sc.nextInt();
 
             System.out.print("Enter Name: ");
 
