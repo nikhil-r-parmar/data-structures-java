@@ -14,8 +14,16 @@ public class ScannerMethods {
         System.out.print("Enter Age: ");
         int age = sc.nextInt();
 
-        System.out.print("Enter Name: ");
-        String name = sc.nextLine();
+        if(sc.hasNextInt()) {
+
+            System.out.print("Enter Name: ");
+            String name = sc.nextLine();
+        } else {
+            
+            System.out.println("Invalid Age entered ");
+        }
+
+        
 
         while(sc.hasNext()) {
 
