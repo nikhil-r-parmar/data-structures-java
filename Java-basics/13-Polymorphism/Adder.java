@@ -9,6 +9,7 @@ public class Adder {
     }
 
     public static void main(String[] args) {
-        
+        System.out.println("Sum: " + add(18, 45));
+        System.out.println("Sum: " + add(18.77, 45.77));
     }
 }
