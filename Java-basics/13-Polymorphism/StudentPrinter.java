@@ -10,6 +10,7 @@ public class StudentPrinter {
     }
 
     public static void main(String[] args) {
-        
+        display(18, "Nikhil");
+        display("Nikhil", 18);
     }
 }
