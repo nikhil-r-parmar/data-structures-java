@@ -10,6 +10,9 @@ public class AreaCalculator {
     }
 
     public static void main(String[] args) {
+
+        System.out.println("Area: " + calculateArea(18));
+        System.out.println("Area: " + calculateArea(18, 45));
         
     }
 }
