@@ -1,5 +1,6 @@
 
 /*
+    square pattern of stars
     ****
     ****
     ****
